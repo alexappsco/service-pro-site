@@ -75,6 +75,16 @@ const Footer = () => {
                 <Typography variant="body2">+971-XXX-XXXX</Typography>
               </Stack>
             </Stack>
+
+            {/* Operator */}
+            <Typography variant="body2" sx={{ maxWidth: 360, mb: 1.5 }}>
+              Operated by Horizon Business Group Limited, registered in Ras Al
+              Khaimah, United Arab Emirates
+            </Typography>
+            <Stack direction="row" spacing={1} alignItems="center" mb={2}>
+              <LocationOnIcon fontSize="small" />
+              <Typography variant="body2">License No: 07011617</Typography>
+            </Stack>
           </Box>
 
           {/* Right */}
